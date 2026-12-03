@@ -1,0 +1,9 @@
+node_modules/
+model/
+*.pt
+*.jsonl
+!eval_prompts.jsonl
+*.out
+*.log
+__pycache__/
+rs/
